@@ -24,7 +24,7 @@ exploit from [civ7-fs](https://github.com/HerXayah/civ7-fs) and Gezine's
   home when you get the micronag (telling you this card isn't supported).
 - A computer on the same network, preferably running Linux or macOS, with a
   recent Node.js (tested with 24). No `npm install` is needed.
-- The [kaiHEN](https://github.com/ouncebrew/kaihen) 20261114c release, unpacked.
+- The [kaiHEN](https://github.com/ouncebrew/kaihen) release archive, unpacked (tested with 20261114c; upstream is on 20261201.1 as of Dec 2026).
 
 ## Booting kaiHEN
 
